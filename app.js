@@ -65,3 +65,34 @@ function renderDecision() {
 
 [baselineInput, actualInput, toleranceInput].forEach((input) => input.addEventListener('input', renderDecision));
 renderDecision();
+
+
+let deferredInstallPrompt;
+const installButton = document.querySelector('#installAppButton');
+
+if (installButton) {
+  installButton.disabled = true;
+  installButton.textContent = 'Install from browser menu';
+
+  window.addEventListener('beforeinstallprompt', (event) => {
+    event.preventDefault();
+    deferredInstallPrompt = event;
+    installButton.disabled = false;
+    installButton.textContent = 'Install App';
+  });
+
+  installButton.addEventListener('click', async () => {
+    if (!deferredInstallPrompt) return;
+    deferredInstallPrompt.prompt();
+    await deferredInstallPrompt.userChoice;
+    deferredInstallPrompt = null;
+    installButton.disabled = true;
+    installButton.textContent = 'Installed or ready';
+  });
+}
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./service-worker.js').catch(() => {});
+  });
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Shift Happens",
+  "short_name": "Shift Happens",
+  "description": "Edge-native Personal Twin app for adaptive behavior tracking without cloud dependency.",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101827",
+  "theme_color": "#6372ff",
+  "lang": "en",
+  "categories": [
+    "productivity",
+    "health",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "assets/favicon.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/adaptive-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "assets/research-poster.png",
+      "sizes": "2048x1447",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ]
+}

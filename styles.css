@@ -394,3 +394,27 @@ input[type="time"], input[type="range"] {
   .footer { flex-direction: column; }
   .footer div:last-child { text-align: left; }
 }
+
+
+.install-section { padding-top: 38px; padding-bottom: 38px; }
+.install-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 24px;
+  align-items: center;
+  padding: 34px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(99, 114, 255, .18);
+  background: linear-gradient(135deg, rgba(255,255,255,.92), rgba(230,236,255,.78));
+  box-shadow: 0 24px 70px rgba(16, 24, 39, .08);
+}
+.install-card h2 { margin: 14px 0 10px; }
+.install-card p { margin-bottom: 0; color: var(--muted); line-height: 1.7; }
+.install-button { border: 0; cursor: pointer; white-space: nowrap; font-family: inherit; font-size: 15px; }
+.install-button[disabled] { opacity: .55; cursor: default; }
+.ios-install-note { grid-column: 1 / -1; font-size: 14px; }
+
+@media (max-width: 720px) {
+  .install-card { grid-template-columns: 1fr; padding: 24px; }
+  .install-button { width: 100%; }
+}
