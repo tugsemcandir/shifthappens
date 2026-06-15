@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Shift Happens is an edge-native Personal Twin system for private, lightweight behavioral tracking without deep learning overhead." />
+    <title>Shift Happens | Edge-Native Personal Twin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-a"></div>
+    <div class="bg-orb orb-b"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Shift Happens home">
+        <img src="assets/logo.svg" alt="Shift Happens logo" />
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#engine">Engine</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#app">App</a>
+        <a href="#research">Research</a>
+      </nav>
+      <a class="header-cta" href="#demo">Try the demo</a>
+    </header>
+
+    <main id="top">
+      <section class="hero section-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">90% Accuracy · 0% Cloud Dependency · 93% CPU Reduction</div>
+          <h1>Behavior tracking that bends with real life.</h1>
+          <p class="hero-lead">
+            Shift Happens is a lightweight Personal Twin architecture that tracks daily routines locally, absorbs natural delays as probabilistic shifts, and protects behavioral data by keeping computation on the device.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#app">Explore the product</a>
+            <a class="secondary-button" href="#research">Read the research</a>
+          </div>
+          <div class="author-card">
+            <span class="avatar">TÇ</span>
+            <div>
+              <strong>Tuğsem Çandır</strong>
+              <span>Mechatronics Engineer · Bahçeşehir University</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Shift Happens mobile dashboard preview">
+          <div class="phone-frame">
+            <div class="phone-top"></div>
+            <div class="app-mini-header">
+              <div>
+                <span class="mini-label">Today</span>
+                <strong>Smart Timeline</strong>
+              </div>
+              <span class="privacy-chip">Local</span>
+            </div>
+            <div class="score-ring">
+              <span>90%</span>
+              <small>Prediction confidence</small>
+            </div>
+            <div class="timeline-card done">
+              <span class="dot"></span>
+              <div><strong>Morning Run</strong><small>Completed · 07:15</small></div>
+            </div>
+            <div class="timeline-card shifted">
+              <span class="dot"></span>
+              <div><strong>Reading Session</strong><small>Shifted · +42 min absorbed</small></div>
+            </div>
+            <div class="timeline-card next">
+              <span class="dot"></span>
+              <div><strong>Focus Block</strong><small>Recalibrated to 10:40</small></div>
+            </div>
+          </div>
+          <div class="floating-stat stat-one"><strong>12s</strong><span>response</span></div>
+          <div class="floating-stat stat-two"><strong>0%</strong><span>cloud</span></div>
+        </div>
+      </section>
+
+      <section class="metrics-strip" aria-label="Performance metrics">
+        <article><strong>90%</strong><span>Prediction accuracy</span></article>
+        <article><strong>93%</strong><span>CPU overhead reduction</span></article>
+        <article><strong>12 sec</strong><span>Local response time</span></article>
+        <article><strong>0%</strong><span>External cloud dependency</span></article>
+      </section>
+
+      <section class="section" id="problem">
+        <div class="section-heading">
+          <span class="eyebrow">Why it matters</span>
+          <h2>Deep learning is powerful, but routine tracking does not need a supercomputer.</h2>
+          <p>Traditional systems treat habits as rigid, fixed patterns. Shift Happens uses structured logs and transparent rules to handle realistic human deviations without heavy neural networks.</p>
+        </div>
+        <div class="comparison-grid">
+          <article class="comparison-card old">
+            <span class="card-icon">✕</span>
+            <h3>Traditional AI</h3>
+            <ul>
+              <li>Static baselines punish small delays.</li>
+              <li>Cloud synchronization adds latency and privacy risk.</li>
+              <li>Heavy attention/recurrent models drain CPU and battery.</li>
+            </ul>
+          </article>
+          <article class="comparison-card new">
+            <span class="card-icon">✓</span>
+            <h3>Shift Happens</h3>
+            <ul>
+              <li>Probabilistic tolerance zones absorb realistic routine drift.</li>
+              <li>Edge-native calculations keep sensitive logs on the device.</li>
+              <li>Rule-based statistics make decisions explainable and efficient.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section dark-panel" id="engine">
+        <div class="section-heading compact">
+          <span class="eyebrow">Soft Probabilistic Engine</span>
+          <h2>Three phases that keep habits alive.</h2>
+        </div>
+        <div class="engine-layout">
+          <div class="engine-curve" aria-hidden="true">
+            <svg viewBox="0 0 820 360" role="img" aria-label="Probabilistic shift curve">
+              <defs>
+                <linearGradient id="curveGrad" x1="0" x2="1">
+                  <stop offset="0%" stop-color="#79c7ff"/>
+                  <stop offset="54%" stop-color="#ffb25e"/>
+                  <stop offset="100%" stop-color="#65e4b6"/>
+                </linearGradient>
+                <filter id="glow">
+                  <feGaussianBlur stdDeviation="7" result="blur"/>
+                  <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+              </defs>
+              <path d="M70 250 C 190 125, 280 125, 370 205 S 520 295, 610 180 S 740 95, 780 132" fill="none" stroke="url(#curveGrad)" stroke-width="16" stroke-linecap="round" filter="url(#glow)"/>
+              <path d="M70 250 C 190 125, 280 125, 370 205 S 520 295, 610 180 S 740 95, 780 132" fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="90" cy="232" r="14" fill="#79c7ff"/>
+              <circle cx="420" cy="230" r="14" fill="#ffb25e"/>
+              <circle cx="720" cy="132" r="14" fill="#65e4b6"/>
+              <text x="62" y="295" fill="#d9e4ff" font-size="22" font-weight="800">Static Baseline</text>
+              <text x="330" y="315" fill="#ffe4c2" font-size="22" font-weight="800">Tolerated Shift</text>
+              <text x="610" y="80" fill="#caffe6" font-size="22" font-weight="800">New Normal</text>
+            </svg>
+          </div>
+          <div class="phase-list">
+            <article><span>01</span><div><h3>Established Routine</h3><p>The system learns a recurring action, such as a regular morning activity.</p></div></article>
+            <article><span>02</span><div><h3>Tolerated Variance</h3><p>A delay is measured against the tolerance margin instead of being rejected immediately.</p></div></article>
+            <article><span>03</span><div><h3>Recalibrated Baseline</h3><p>Persistent shifts update the routine baseline while preserving the user's motivation streak.</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="demo">
+        <div class="section-heading compact">
+          <span class="eyebrow">Interactive prototype</span>
+          <h2>Try the Shift Protocol.</h2>
+          <p>Change the planned and actual time to see whether the engine treats the event as a shift or a real anomaly.</p>
+        </div>
+        <div class="demo-card">
+          <div class="controls">
+            <label>Baseline time<input id="baselineTime" type="time" value="08:00" /></label>
+            <label>Actual time<input id="actualTime" type="time" value="09:10" /></label>
+            <label>Tolerance margin<input id="tolerance" type="range" min="15" max="180" value="90" /><span id="toleranceText">90 min</span></label>
+          </div>
+          <div class="decision-result" id="decisionResult" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section" id="architecture">
+        <div class="section-heading compact">
+          <span class="eyebrow">Architecture</span>
+          <h2>A closed local loop: Screen, Brain, Safe.</h2>
+        </div>
+        <div class="architecture-grid">
+          <article class="arch-card">
+            <span>01</span>
+            <h3>The Screen</h3>
+            <p>A clean interface where users log routines without seeing the underlying math.</p>
+          </article>
+          <article class="arch-card brain">
+            <span>02</span>
+            <h3>The Brain</h3>
+            <p>The local rule-based probabilistic engine calculates shifts, tolerances, and baseline updates.</p>
+          </article>
+          <article class="arch-card">
+            <span>03</span>
+            <h3>The Safe</h3>
+            <p>An offline storage layer keeps behavioral logs locked inside the device.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section app-section" id="app">
+        <div class="app-copy">
+          <span class="eyebrow">Mobile application</span>
+          <h2>A calm dashboard for a complex engine.</h2>
+          <p>The app hides probability calculations in the background. Users only see clear insights: completed routines, shifted tasks, recalibrated times, and local privacy status.</p>
+          <div class="feature-pills">
+            <span>Smart Timeline</span><span>Local Engine</span><span>Shift Status</span><span>Privacy Lock</span>
+          </div>
+        </div>
+        <div class="app-screens">
+          <div class="screen-card">
+            <strong>Morning Routine</strong>
+            <div class="mini-timeline"><span></span><span></span><span></span></div>
+            <p>Reading was delayed but accepted as a Shift. Streak preserved.</p>
+          </div>
+          <div class="screen-card active">
+            <strong>Engine Decision</strong>
+            <div class="decision-badge">SHIFT TRIGGERED</div>
+            <p>+42 min is inside tolerance. New baseline: 09:12.</p>
+          </div>
+          <div class="screen-card">
+            <strong>Privacy Mode</strong>
+            <div class="lock-visual">⌁</div>
+            <p>Cloud sync disabled. All calculations run locally.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="impact">
+        <div class="section-heading compact">
+          <span class="eyebrow">Use cases</span>
+          <h2>Designed for daily life, health, and future smart homes.</h2>
+        </div>
+        <div class="usecase-grid">
+          <article><span>⚡</span><h3>Productivity</h3><p>Adapts daily schedules without punishing realistic delays.</p></article>
+          <article><span>♡</span><h3>Health & Sleep</h3><p>Future wearable sync can shift routines when fatigue or stress is detected.</p></article>
+          <article><span>⌂</span><h3>Smart Home</h3><p>Future IoT integration can synchronize home devices with recalibrated routines.</p></article>
+        </div>
+      </section>
+
+      <section class="section research-section" id="research">
+        <div class="section-heading compact">
+          <span class="eyebrow">Research foundation</span>
+          <h2>From academic poster to product experience.</h2>
+          <p>The website and app are based on the submitted poster, literature review, report, and Shift Happens presentation.</p>
+        </div>
+        <div class="poster-card">
+          <img src="assets/research-poster.png" alt="Research poster for rule-based statistical behavior modeling" />
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <img src="assets/logo.svg" alt="Shift Happens logo" />
+        <p>Life is busy. The system should adapt.</p>
+      </div>
+      <div>
+        <strong>Created by</strong>
+        <span>Tuğsem Çandır</span>
+        <span>Mechatronics Engineer</span>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
